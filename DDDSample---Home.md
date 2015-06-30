@@ -2,7 +2,7 @@
 One of the most requested aids to coming up to speed on DDD has been a running example application. Starting from a simple set of functions and a model based on the cargo example used in [Eric Evans' book](http://dddcommunity.org/book/evans_2003/), we have built a running application with which to demonstrate a practical implementation of the building block patterns as well as illustrate the impact of aggregates and bounded contexts.
 
 ## Status
-The sample app was first released in 2008, so it's been around for some time, sadly without much love from its developers for the last few years. We are now in the process of restoring it to incorporate the developments in DDD and changes in technology landscape that have occurred. Follow our work on the [development blog](http://citerus.github.io/dddsample-core/).
+The sample app was first released in 2008, so it's been around for some time, sadly without much love from its developers for the last few years. We are now in the process of restoring it to incorporate the developments in DDD and changes in the technology landscape that have occurred. Follow our work on the [development blog](http://citerus.github.io/dddsample-core/).
 
 ## Purpose
 **A how-to example for implementing a typical DDD application**
