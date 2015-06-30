@@ -19,4 +19,4 @@ Reimplementing the sample app using a new platform will give a side-by-side comp
 ##Caveats
 Domain-driven design is a very broad topic, and contains lots of things that are difficult or impossible to incorporate into the code base of a sample application. Perhaps most important is communication with the domain expert, iterative modelling and the discovery of a ubiquitous language. This application is a snapshot in time, the result of a development effort that you need to imagine has been utilizing domain-driven design, to show how one can structure an application around an isolated, rich domain model in a realistic environment.
 
-This project is a joint effort by Eric Evans' company Domain Language and the Swedish software consulting company Citerus.
+The original project was a joint effort by Eric Evans' company Domain Language and the Swedish software consulting company Citerus.
