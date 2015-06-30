@@ -18,4 +18,4 @@ Clone the source from: https://github.com/citerus/dddsample-regapp
 * Build the application: `mvn clean install`
 * Run it from inside your IDE (pending better build and run instructions).
 
-NOTE: before you start the Registration Application, the core application must be running on the WSDL URL host in the file `app.properties`, which defaults to `localhost:8080`. Edit this file to point at the host where the core application is running.
+NOTE: before you start the Registration Application, the core application must be running on the WSDL URL host in the file `app.properties`, which defaults to localhost:8080. Edit this file to point at the host where the core application is running.
