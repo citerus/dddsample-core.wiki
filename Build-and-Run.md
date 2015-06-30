@@ -8,7 +8,7 @@ Clone the source from: https://github.com/citerus/dddsample-core
 * Build the application: `mvn clean install` 
 * Run it: `mvn jetty:run`
 
-The start page is available at (http://localhost:8080/dddsample), and has links to the various interfaces.
+The start page is available at http://localhost:8080/dddsample, and has links to the various interfaces.
 
 There is a [screencast](http://dddsample.sourceforge.net/screencast.html) available on the project site that demonstrates how the different interfaces are used.
 
