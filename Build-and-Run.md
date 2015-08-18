@@ -16,6 +16,6 @@ There is a [screencast](http://dddsample.sourceforge.net/screencast.html) availa
 Clone the source from: https://github.com/citerus/dddsample-regapp
 
 * Build the application: `mvn clean install`
-* Run it from inside your IDE (pending better build and run instructions).
+* Run it from command line: `java -jar target/register-app-2.0-SNAPSHOT-shaded.jar`
 
 NOTE: before you start the Registration Application, the core application must be running on the WSDL URL host in the file `app.properties`, which defaults to localhost:8080. Edit this file to point at the host where the core application is running.
